@@ -1,0 +1,6 @@
+pytest
+pytest-cov
+pytest-mock
+great_expectations
+flake8
+coverage-badge

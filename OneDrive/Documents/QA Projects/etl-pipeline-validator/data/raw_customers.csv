@@ -1,0 +1,5 @@
+id,name,email,age,signup_date
+1,Alice,alice@test.com,30,2023-01-01
+2,Bob,bad-email,,- 
+3,Charlie,charlie@test.com,17,2022-14-05
+4,,dave@test.com,25,2021-05-10

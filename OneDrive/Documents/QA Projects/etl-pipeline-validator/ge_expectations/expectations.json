@@ -1,0 +1,9 @@
+{
+  "expectations": [
+    {"expectation_type": "expect_column_values_to_not_be_null", "kwargs": {"column": "id"}},
+    {"expectation_type": "expect_column_values_to_match_regex", "kwargs": {"column": "email", "regex": "[^@]+@[^@]+\\.[^@]+"}},
+    {"expectation_type": "expect_column_min_to_be_between", "kwargs": {"column": "age", "min_value": 18}},
+    {"expectation_type": "expect_column_values_to_not_be_null", "kwargs": {"column": "signup_date"}}
+  ]
+}
+
